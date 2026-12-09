@@ -7,11 +7,14 @@
     "com.unity.inputsystem": "1.20.2",
     "com.unity.render-pipelines.universal": "17.0.3",
     "com.unity.ugui": "2.0.0",
-    "com.vheos.architecture": "https://github.com/Vheos/UnitySdk.git?path=Assets/UnitySdk/Architecture",
-    "com.vheos.compact-unity-events": "https://github.com/Vheos/UnitySdk.git?path=Assets/UnitySdk/CompactUnityEvents",
-    "com.vheos.csharp-fills": "https://github.com/Vheos/UnitySdk.git?path=Assets/UnitySdk/CSharpFills",
-    "com.vheos.managers": "https://github.com/Vheos/UnitySdk.git?path=Assets/UnitySdk/Managers",
-    "com.vheos.miscellaneous": "https://github.com/Vheos/UnitySdk.git?path=Assets/UnitySdk/Miscellaneous",
-    "com.vheos.object-sources": "https://github.com/Vheos/UnitySdk.git?path=Assets/UnitySdk/ObjectSources"
+    "com.vheos.unitysdk.animation": "https://github.com/Vheos/UnitySdk.git?path=Assets/UnitySdk/Animation",
+    "com.vheos.unitysdk.architecture": "https://github.com/Vheos/UnitySdk.git?path=Assets/UnitySdk/Architecture",
+    "com.vheos.unitysdk.collision-manager": "https://github.com/Vheos/UnitySdk.git?path=Assets/UnitySdk/CollisionManager",
+    "com.vheos.unitysdk.compact-unity-events": "https://github.com/Vheos/UnitySdk.git?path=Assets/UnitySdk/CompactUnityEvents",
+    "com.vheos.unitysdk.csharp-fills": "https://github.com/Vheos/UnitySdk.git?path=Assets/UnitySdk/CSharpFills",
+    "com.vheos.unitysdk.managers": "https://github.com/Vheos/UnitySdk.git?path=Assets/UnitySdk/Managers",
+    "com.vheos.unitysdk.math": "https://github.com/Vheos/UnitySdk.git?path=Assets/UnitySdk/Math",
+    "com.vheos.unitysdk.miscellaneous": "https://github.com/Vheos/UnitySdk.git?path=Assets/UnitySdk/Miscellaneous",
+    "com.vheos.unitysdk.object-sources": "https://github.com/Vheos/UnitySdk.git?path=Assets/UnitySdk/ObjectSources"
   }
 }

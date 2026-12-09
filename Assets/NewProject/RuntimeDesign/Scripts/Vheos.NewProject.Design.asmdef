@@ -1,0 +1,14 @@
+{
+    "name": "Vheos.NewProject.Design",
+    "rootNamespace": "Vheos.NewProject.Design",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

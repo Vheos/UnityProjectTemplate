@@ -180,57 +180,84 @@
         "com.unity.modules.physics": "1.0.0"
       }
     },
-    "com.vheos.architecture": {
+    "com.vheos.unitysdk.animation": {
+      "version": "https://github.com/Vheos/UnitySdk.git?path=Assets/UnitySdk/Animation",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.vheos.unitysdk.miscellaneous": "0.1.0"
+      },
+      "hash": "9fdd41eea2fbfb829c51fcfca0dafec512036259"
+    },
+    "com.vheos.unitysdk.architecture": {
       "version": "https://github.com/Vheos/UnitySdk.git?path=Assets/UnitySdk/Architecture",
       "depth": 0,
       "source": "git",
       "dependencies": {
-        "com.vheos.object-sources": "0.1.0",
-        "com.vheos.miscellaneous": "0.1.0"
+        "com.vheos.unitysdk.object-sources": "0.1.0",
+        "com.vheos.unitysdk.miscellaneous": "0.1.0"
       },
-      "hash": "dcf7dcde4b191f1d9ebe99571817ad7e8368779f"
+      "hash": "9fdd41eea2fbfb829c51fcfca0dafec512036259"
     },
-    "com.vheos.compact-unity-events": {
+    "com.vheos.unitysdk.collision-manager": {
+      "version": "https://github.com/Vheos/UnitySdk.git?path=Assets/UnitySdk/CollisionManager",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.vheos.unitysdk.object-sources": "0.1.0",
+        "com.vheos.unitysdk.miscellaneous": "0.1.0",
+        "com.vheos.unitysdk.math": "0.1.0"
+      },
+      "hash": "9fdd41eea2fbfb829c51fcfca0dafec512036259"
+    },
+    "com.vheos.unitysdk.compact-unity-events": {
       "version": "https://github.com/Vheos/UnitySdk.git?path=Assets/UnitySdk/CompactUnityEvents",
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "dcf7dcde4b191f1d9ebe99571817ad7e8368779f"
+      "hash": "9fdd41eea2fbfb829c51fcfca0dafec512036259"
     },
-    "com.vheos.csharp-fills": {
+    "com.vheos.unitysdk.csharp-fills": {
       "version": "https://github.com/Vheos/UnitySdk.git?path=Assets/UnitySdk/CSharpFills",
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "dcf7dcde4b191f1d9ebe99571817ad7e8368779f"
+      "hash": "9fdd41eea2fbfb829c51fcfca0dafec512036259"
     },
-    "com.vheos.managers": {
+    "com.vheos.unitysdk.managers": {
       "version": "https://github.com/Vheos/UnitySdk.git?path=Assets/UnitySdk/Managers",
       "depth": 0,
       "source": "git",
       "dependencies": {
-        "com.vheos.object-sources": "0.1.0",
-        "com.vheos.miscellaneous": "0.1.0",
+        "com.vheos.unitysdk.object-sources": "0.1.0",
+        "com.vheos.unitysdk.miscellaneous": "0.1.0",
         "com.unity.inputsystem": "1.18.0",
         "com.eflatun.scenereference": "4.1.1"
       },
-      "hash": "dcf7dcde4b191f1d9ebe99571817ad7e8368779f"
+      "hash": "9fdd41eea2fbfb829c51fcfca0dafec512036259"
     },
-    "com.vheos.miscellaneous": {
+    "com.vheos.unitysdk.math": {
+      "version": "https://github.com/Vheos/UnitySdk.git?path=Assets/UnitySdk/Math",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "9fdd41eea2fbfb829c51fcfca0dafec512036259"
+    },
+    "com.vheos.unitysdk.miscellaneous": {
       "version": "https://github.com/Vheos/UnitySdk.git?path=Assets/UnitySdk/Miscellaneous",
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "dcf7dcde4b191f1d9ebe99571817ad7e8368779f"
+      "hash": "9fdd41eea2fbfb829c51fcfca0dafec512036259"
     },
-    "com.vheos.object-sources": {
+    "com.vheos.unitysdk.object-sources": {
       "version": "https://github.com/Vheos/UnitySdk.git?path=Assets/UnitySdk/ObjectSources",
       "depth": 0,
       "source": "git",
       "dependencies": {
-        "com.vheos.miscellaneous": "0.1.0"
+        "com.vheos.unitysdk.miscellaneous": "0.1.0"
       },
-      "hash": "dcf7dcde4b191f1d9ebe99571817ad7e8368779f"
+      "hash": "9fdd41eea2fbfb829c51fcfca0dafec512036259"
     },
     "nuget-packages": {
       "version": "file:nuget-packages",

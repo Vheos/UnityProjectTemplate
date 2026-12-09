@@ -1,0 +1,19 @@
+{
+    "name": "Vheos.NewProject.Editor",
+    "rootNamespace": "Vheos.NewProject.Editor",
+    "references": [
+        "GUID:c4562ff68f382644d817901fd38d2a4c",
+        "GUID:4d1c33c8f37edbe42bcaf15b46e83588"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

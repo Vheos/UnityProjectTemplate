@@ -1,0 +1,14 @@
+{
+    "name": "Vheos.UnitySdk.Miscellaneous.GlobalUsings",
+    "rootNamespace": "Vheos.UnitySdk.Miscellaneous.GlobalUsings",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

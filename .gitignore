@@ -139,23 +139,39 @@ crashlytics-build.properties
 
 
 
-# Rules below have been added on top of the official Unity .gitignore
+# Custom rules
 
-# Private
+# Ignore:
+#    Visual Studio Installer generated file
+#    Visual Studio 2026 solution file
+*.vsconfig
+*.slnx
+
+# Ignore: auto-completion for UXML files
+/UIElementsSchema/
+
+# Ignore: paid assets
+**/Packages/com.sisus.init-args*
+**/Packages/com.sisus.shared*
+**/Packages/vFavorites*
+**/Packages/vFolders*
+**/Packages/vHierarchy*
+**/Packages/vInspector*
+**/Packages/vTabs*
+
+# Include:
+#    opened scenes and their state (loaded, active)
+#    snap settings
+!/Library/LastSceneManagerSetup.txt
+!/Library/EditorSnapSettings.asset
+
+# Include:
+#    all folders ignored by Unity (ending with ~)
+!**/*~/**
+
+# Ignore: private folders
 [Pp]rivate/
 [Pp]rivate.meta
 
-# Visual Studio Installer generated file
-*.vsconfig
-
-# Visual Studio 2026 solution file
-*.slnx
-
-# Hierarchy: opened scenes and their state (loaded, active)
-!/Library/LastSceneManagerSetup.txt
-
-# Scene view: snap settings
-!/Library/EditorSnapSettings.asset
-
-# Auto-completion for UXML files
-/UIElementsSchema/
+# Ignore: symlink meta files
+*.symlink.meta
